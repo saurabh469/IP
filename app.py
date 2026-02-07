@@ -41,7 +41,7 @@ def quiz():
 
 @app.route('/result')
 def result():
-    return render_template('result.html')
+    return render_template('quiz.html')
 
 
 @app.route('/leaderboard')
